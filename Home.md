@@ -1,0 +1,3 @@
+Welcome to the portland wiki!
+My family and I are planning to move that way and we are facing obstacles to our aspirations of living in Portland or the surrounding areas. I like Dallas to the south and the Mountainous areas of the rural as well as suburbia. I would love to come alone to roommate in a loft-style living home in downtown? Can anyone of the GitHub family contact me on my email or personal phone via text and help in any way possible?1+682-561-5039 or 682-718-0478
+emails areas follows:willjavid@outlook.com,ValiJavidMiroseti@gmail.com or byt2022.1996@outlook.com and gmail.com
